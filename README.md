@@ -18,12 +18,12 @@
 ## Screenshots
 
 ### Main Interface — Custom Presets, Per-Clip Gyro / Optical Flow Toggle, Naming & Interactive Multi-Segment Timeline
-![FPV Batch Stabilizer Pro Main Window](./docs/screenshots/main_window.png)
+![FPV Batch Stabilizer Pro Main Window](./docs/screenshots/main_window_en.png)
 
 ### Engine & Parallel Pipeline Settings / Built-In Bilingual Guide
 | Engine, Cache & Parallel Settings | Built-In User Guide |
 | :---: | :---: |
-| ![Engine Settings](./docs/screenshots/engine_settings.png) | ![Help Guide](./docs/screenshots/help_guide.png) |
+| ![Engine Settings](./docs/screenshots/engine_settings_en.png) | ![Help Guide](./docs/screenshots/help_guide_en.png) |
 
 ---
 
